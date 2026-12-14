@@ -92,5 +92,5 @@ The following visualizations were created using Microsoft Power BI:
 - Department: Displays information for a selected department.
 - Gender: Allows comparison of shopping behaviour by gender.
 - Age Group: Helps analyse online shopping behaviour across different age groups.
-
+  ![IMAGE](IMAGE/Dashboard.png)
 
